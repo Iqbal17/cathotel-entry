@@ -62,7 +62,7 @@ stay sound permanent and deliberate, which sharpens the hotel
 joke (the guest who never leaves) instead of merely reporting
 it. Nothing else changed: the bed/staff/room-service ratings
 and the "Five stars" verdict were already doing their work.
-The revised line is 139 characters, inside the 159 cap.
+The revised line is 138 characters, inside the 159 cap.
 """
 
 import os
